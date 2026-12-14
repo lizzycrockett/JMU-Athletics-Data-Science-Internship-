@@ -91,4 +91,4 @@ The recordings are body-motion data of identifiable people, and the trainer scor
 
 ## Author and license
 
-Author: Liz Crockett. License: [to be added].
+Author: Liz Crockett
